@@ -10,7 +10,9 @@ Aplicación web minimalista y responsiva para gestionar tareas diarias, desarrol
 - **Limpieza rápida:** Botón dedicado para eliminar todas las tareas completadas en un clic.
 - **Persistencia local:** Guarda automáticamente los cambios en `localStorage` del navegador.
 - **Diseño adaptable:** Interfaz limpia centrada en tarjeta, compatible con escritorio y dispositivos móviles.
-
+![Descripción de la imagen](./fondo0.jpg)
+![Descripción de la imagen](./fondo1.jpg)
+![Descripción de la imagen](./fondo2.jpg)
 ## Estructura del proyecto
 
 ```text
